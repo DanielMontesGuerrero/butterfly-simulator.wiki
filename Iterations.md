@@ -9,3 +9,4 @@
 - [ ] Improve artwork
 - [ ] Add maze map generation
 - [ ] Add puzzles
+- [ ] Improve camera movement
