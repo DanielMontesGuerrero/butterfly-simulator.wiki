@@ -7,6 +7,7 @@
 - [ ] Add procedural generation of enemies
 - [ ] Create UI
 - [ ] Improve artwork
+- [ ] Add multiple layer background
 - [ ] Add maze map generation
 - [ ] Add puzzles
 - [ ] Improve camera movement
