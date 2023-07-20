@@ -3,7 +3,7 @@
 - [x] Add character movement
 - [x] Add camera movement
 - [x] Add static enemies
-- [x] Add dynamic enemies
+- [ ] Add dynamic enemies
 - [ ] Add procedural generation of enemies
 - [ ] Create UI
 - [ ] Add sound
