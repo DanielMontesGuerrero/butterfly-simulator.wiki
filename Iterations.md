@@ -16,6 +16,7 @@
 - [ ] Add multiple layer background
 - [ ] Add puzzles
 - [ ] Improve camera movement
+- [ ] Support multiple screen resolutions
   - [ ] Don't allow player outside camera
 - [ ] Improve enemies movement
   - [ ] Add custom rotation
