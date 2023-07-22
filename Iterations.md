@@ -11,6 +11,8 @@
   - [ ] Add custom sprites
   - [ ] Add background
 - [ ] Add multiple layer background
+- [ ] Add collectables
+- [ ] Add follow enemies
 - [ ] Add maze map generation
 - [ ] Add puzzles
 - [ ] Improve camera movement
