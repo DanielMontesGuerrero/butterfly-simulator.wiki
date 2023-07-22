@@ -6,14 +6,14 @@
 - [x] Add dynamic enemies
 - [x] Add procedural generation of enemies
 - [ ] Create UI
+- [ ] Add collectables
+- [ ] Add follow enemies
+- [ ] Add maze map generation
 - [ ] Add sound
 - [ ] Improve artwork:
   - [ ] Add custom sprites
   - [ ] Add background
 - [ ] Add multiple layer background
-- [ ] Add collectables
-- [ ] Add follow enemies
-- [ ] Add maze map generation
 - [ ] Add puzzles
 - [ ] Improve camera movement
   - [ ] Don't allow player outside camera
