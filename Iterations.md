@@ -5,15 +5,17 @@
 - [x] Add static enemies
 - [x] Add dynamic enemies
 - [x] Add procedural generation of enemies
-- [ ] Create UI
-- [ ] Add collectables
+- [x] Create UI
+- [x] Add collectables
 - [ ] Add follow enemies
+- [ ] Add collectable spawner
 - [ ] Add raycasting
-- [ ] Add maze map generation
 - [ ] Add sound
 - [ ] Improve artwork:
   - [ ] Add custom sprites
   - [ ] Add background
+- [ ] Add maze map generation
+  - [ ] Spawn collectables and enemies in maze
 - [ ] Add multiple layer background
 - [ ] Add puzzles
 - [ ] Improve camera movement
