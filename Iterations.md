@@ -8,6 +8,7 @@
 - [ ] Create UI
 - [ ] Add collectables
 - [ ] Add follow enemies
+- [ ] Add raycasting
 - [ ] Add maze map generation
 - [ ] Add sound
 - [ ] Improve artwork:
