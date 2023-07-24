@@ -7,14 +7,14 @@
 - [x] Add procedural generation of enemies
 - [x] Create UI
 - [x] Add collectables
-- [ ] Add follow enemies
-- [ ] Add collectable spawner
-- [ ] Add raycasting
+- [x] Add follow enemies
+- [x] Add collectable spawner
+- [x] Add raycasting
 - [ ] Add sound
 - [ ] Improve artwork:
   - [ ] Add custom sprites
   - [ ] Add background
-- [ ] Add maze map generation
+- [ ] Add maze map generation / Create game levels
   - [ ] Spawn collectables and enemies in maze
 - [ ] Add multiple layer background
 - [ ] Add puzzles
