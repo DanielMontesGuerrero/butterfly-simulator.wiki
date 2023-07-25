@@ -14,10 +14,12 @@
 - [ ] Improve artwork:
   - [ ] Add custom sprites
   - [ ] Add background
+  - [ ] Add player movement animations
 - [ ] Add maze map generation / Create game levels
   - [ ] Spawn collectables and enemies in maze
 - [ ] Add multiple layer background
 - [ ] Add puzzles
+- [ ] Improve game phase transitions
 - [ ] Improve camera movement
 - [ ] Support multiple screen resolutions
   - [ ] Don't allow player outside camera
