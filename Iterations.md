@@ -15,7 +15,7 @@
   - [ ] Add custom sprites
   - [ ] Add background
   - [ ] Add player movement animations
-- [ ] Configure gameplay
+- [ ] Configure gameplay:
   - [ ] Configure how much collectables spawn
   - [ ] Configure how much enemies spawn
   - [ ] Configure how often gravity changes
@@ -29,3 +29,5 @@
   - [ ] Don't allow player outside camera
 - [ ] Improve enemies movement
   - [ ] Add custom rotation
+- [ ] Improve gravity changes:
+  - [ ] Add different intensity to changes
