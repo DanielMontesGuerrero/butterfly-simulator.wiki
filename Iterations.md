@@ -17,7 +17,8 @@
   - [ ] Add player movement animations
 - [ ] Configure gameplay
   - [ ] Configure how much collectables spawn
-  - [ ] COnfigure how much enemies spawn
+  - [ ] Configure how much enemies spawn
+  - [ ] Configure how often gravity changes
 - [ ] Add maze map generation / Create game levels
   - [ ] Spawn collectables and enemies in maze
 - [ ] Add multiple layer background
