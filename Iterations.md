@@ -15,7 +15,9 @@
   - [ ] Add custom sprites
   - [ ] Add background
   - [ ] Add player movement animations
+  - [ ] Add gravity change animation effect
 - [ ] Configure gameplay:
+  - [ ] Configure debug mode
   - [ ] Configure how much collectables spawn
   - [ ] Configure how much enemies spawn
   - [ ] Configure how often gravity changes
