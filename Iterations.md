@@ -29,7 +29,8 @@
 - [ ] Improve camera movement
 - [ ] Support multiple screen resolutions
   - [ ] Don't allow player outside camera
-- [ ] Improve enemies movement
+- [ ] Improve enemies
   - [ ] Add custom rotation
+  - [ ] Spawn different size enemies
 - [ ] Improve gravity changes:
   - [ ] Add different intensity to changes
