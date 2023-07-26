@@ -10,7 +10,9 @@
 - [x] Add follow enemies
 - [x] Add collectable spawner
 - [x] Add raycasting
-- [ ] Add sound
+- [x] Add sound
+- [ ] Add maze map generation / Create game levels
+  - [ ] Spawn collectables and enemies in maze
 - [ ] Improve artwork:
   - [ ] Add custom sprites
   - [ ] Add background
@@ -21,8 +23,6 @@
   - [ ] Configure how much collectables spawn
   - [ ] Configure how much enemies spawn
   - [ ] Configure how often gravity changes
-- [ ] Add maze map generation / Create game levels
-  - [ ] Spawn collectables and enemies in maze
 - [ ] Add multiple layer background
 - [ ] Add puzzles
 - [ ] Improve game phase transitions
