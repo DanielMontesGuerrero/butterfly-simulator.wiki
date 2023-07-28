@@ -12,7 +12,6 @@
 - [x] Add raycasting
 - [x] Add sound
 - [ ] Add maze map generation / Create game levels
-  - [ ] Spawn collectables and enemies in maze
 - [ ] Improve artwork:
   - [ ] Add custom sprites
   - [ ] Add background
@@ -32,5 +31,6 @@
 - [ ] Improve enemies
   - [ ] Add custom rotation
   - [ ] Spawn different size enemies
+  - [ ] Spawn collectables and enemies in maze
 - [ ] Improve gravity changes:
   - [ ] Add different intensity to changes
